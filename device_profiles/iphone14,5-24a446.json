@@ -23,6 +23,6 @@
   "kernel_sha256": "d99b7719ad4b367db264a7682806aecaf6e0621c6761d07325a58337319d4238",
   "machine": "iPhone14,5",
   "schema": 1,
-  "status": "candidate",
-  "templates_validated": false
+  "status": "runtime-validated",
+  "templates_validated": true
 }
